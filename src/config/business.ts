@@ -5,7 +5,7 @@ export const business = {
   tagline: 'Tratamentos automotivos especializados para quem exige mais do que uma simples lavagem.',
   demoMode: true,
   locale: 'pt-BR',
-  domain: 'demo-auto.elil.com.br',
+  domain: 'auto.elil.com.br',
   agency: {
     name: 'ELIL AI',
     url: 'https://elil.com.br/',
