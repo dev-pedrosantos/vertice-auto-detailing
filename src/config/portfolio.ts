@@ -1,0 +1,58 @@
+export const portfolioItems = [
+  {
+    id: 'p1',
+    title: 'Silhueta esportiva',
+    category: 'Pintura',
+    image: '/images/portfolio/01.jpg',
+    alt: 'Perfil de carro esportivo preto com pintura brilhante',
+  },
+  {
+    id: 'p2',
+    title: 'Presença noturna',
+    category: 'Exterior',
+    image: '/images/portfolio/02.jpg',
+    alt: 'Veículo premium preto com pintura espelhada',
+  },
+  {
+    id: 'p3',
+    title: 'Frente icônica',
+    category: 'Detalhe',
+    image: '/images/portfolio/03.jpg',
+    alt: 'Frente de supercarro preto',
+  },
+  {
+    id: 'p4',
+    title: 'Linha de carroceria',
+    category: 'Acabamento',
+    image: '/images/portfolio/04.jpg',
+    alt: 'Detalhe de carroceria esportiva',
+  },
+  {
+    id: 'p5',
+    title: 'Reflexo profundo',
+    category: 'Pintura',
+    image: '/images/portfolio/05.jpg',
+    alt: 'Reflexos em carroceria preta',
+  },
+  {
+    id: 'p6',
+    title: 'Acabamento premium',
+    category: 'Brilho',
+    image: '/images/portfolio/06.jpg',
+    alt: 'Acabamento premium de pintura automotiva',
+  },
+  {
+    id: 'p7',
+    title: 'Roda e lateral',
+    category: 'Rodas',
+    image: '/images/portfolio/07.jpg',
+    alt: 'Roda e lateral de veículo de luxo',
+  },
+  {
+    id: 'p8',
+    title: 'Composição editorial',
+    category: 'Estúdio',
+    image: '/images/portfolio/08.jpg',
+    alt: 'Composição editorial automotiva',
+  },
+] as const
